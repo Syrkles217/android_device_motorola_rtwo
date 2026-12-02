@@ -1,4 +1,6 @@
 # Audio
+persist.vendor.audio.speaker.stereo=true
+vendor.audio.hac_on=false
 vendor.audio.max.dr=7.2,7.0
 vendor.audio.max.temp=60.0
 vendor.audio.min.dr=5.8,5.6
@@ -10,6 +12,3 @@ ro.camera.enableCamera1MaxZsl=1
 
 # Fingerprint
 ro.hardware.fingerprint=goodix
-
-# Motorola
-ro.mot.build.customerid=global
