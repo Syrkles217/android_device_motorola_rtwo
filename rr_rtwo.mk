@@ -10,6 +10,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from rtwo device
 $(call inherit-product, device/motorola/rtwo/device.mk)
 
+# Read by vendor/rr before the inherit below.
+TARGET_EXCLUDES_AUDIOFX := true
+TARGET_HAS_UDFPS := true
+TARGET_INCLUDE_LIVE_WALLPAPERS := true
+TARGET_SUPPORTS_QUICK_TAP := true
+WITH_GMS := true
+RR_MAINTAINER := SyRkLeS
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/rr/config/common_full_phone.mk)
 
@@ -25,5 +33,3 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=motorola/rtwo_g/rtwo:16/W1TRS36H.56-13-1-3/cb3b97-65907:user/release-keys \
     DeviceProduct=rtwo_g
 
-RR_MAINTAINER :=SyRkLeS
-WITH_GMS := true
